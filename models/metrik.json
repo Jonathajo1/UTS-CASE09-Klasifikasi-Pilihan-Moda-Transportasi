@@ -1,0 +1,90 @@
+{
+ "model_name": "Random Forest",
+ "hasil_cv": {
+  "Logistic Regression": {
+   "f1_macro_mean": 0.7680008302770449,
+   "f1_macro_std": 0.07545394950092045
+  },
+  "Random Forest": {
+   "f1_macro_mean": 0.8799282470656477,
+   "f1_macro_std": 0.06532573914914068
+  }
+ },
+ "metrik_test": {
+  "accuracy": 0.9761904761904762,
+  "f1_macro": 0.9780952380952381,
+  "f1_weighted": 0.9760997732426304,
+  "confusion_matrix": [
+   [
+    10,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    13,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    6,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    12
+   ]
+  ],
+  "report": {
+   "1": {
+    "precision": 1.0,
+    "recall": 0.9090909090909091,
+    "f1-score": 0.9523809523809523,
+    "support": 11.0
+   },
+   "2": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 13.0
+   },
+   "3": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 6.0
+   },
+   "4": {
+    "precision": 0.9230769230769231,
+    "recall": 1.0,
+    "f1-score": 0.96,
+    "support": 12.0
+   },
+   "accuracy": 0.9761904761904762,
+   "macro avg": {
+    "precision": 0.9807692307692308,
+    "recall": 0.9772727272727273,
+    "f1-score": 0.9780952380952381,
+    "support": 42.0
+   },
+   "weighted avg": {
+    "precision": 0.9780219780219781,
+    "recall": 0.9761904761904762,
+    "f1-score": 0.9760997732426304,
+    "support": 42.0
+   }
+  },
+  "n_test": 42
+ },
+ "distribusi_kelas": {
+  "1": 58,
+  "2": 63,
+  "3": 30,
+  "4": 59
+ }
+}
